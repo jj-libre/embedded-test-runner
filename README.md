@@ -13,17 +13,17 @@ suites without a probe.
 
 ### Runners
 
-| Crate | |
-|---|---|
-| [`embedded-test-qemu-runner`](embedded-test-qemu-runner/) | Runs tests under [QEMU](https://www.qemu.org) |
-| [`embedded-test-renode-runner`](embedded-test-renode-runner/) | Runs tests under [Renode](https://renode.io) |
-| [`embedded-test-host-runner`](embedded-test-host-runner/) | Runs tests as native host processes |
+| Crate | | |
+|---|---|---|
+| [`embedded-test-qemu-runner`](embedded-test-qemu-runner/) | Runs tests under [QEMU](https://www.qemu.org) | [![crates.io](https://img.shields.io/crates/v/embedded-test-qemu-runner.svg)](https://crates.io/crates/embedded-test-qemu-runner) |
+| [`embedded-test-renode-runner`](embedded-test-renode-runner/) | Runs tests under [Renode](https://renode.io) | [![crates.io](https://img.shields.io/crates/v/embedded-test-renode-runner.svg)](https://crates.io/crates/embedded-test-renode-runner) |
+| [`embedded-test-host-runner`](embedded-test-host-runner/) | Runs tests as native host processes | [![crates.io](https://img.shields.io/crates/v/embedded-test-host-runner.svg)](https://crates.io/crates/embedded-test-host-runner) |
 
 ### Internal
 
-| Crate | |
-|---|---|
-| [`embedded-test-runner-core`](embedded-test-runner-core/) | Shared library the runners are built on |
+| Crate | | |
+|---|---|---|
+| [`embedded-test-runner-core`](embedded-test-runner-core/) | Shared library the runners are built on | [![crates.io](https://img.shields.io/crates/v/embedded-test-runner-core.svg)](https://crates.io/crates/embedded-test-runner-core) [![docs.rs](https://docs.rs/embedded-test-runner-core/badge.svg)](https://docs.rs/embedded-test-runner-core) |
 
 ### Utils
 
