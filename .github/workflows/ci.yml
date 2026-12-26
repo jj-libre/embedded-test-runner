@@ -66,6 +66,7 @@ jobs:
             --package embedded-test-host-runner
             --package embedded-test-qemu-runner
             --package embedded-test-renode-runner
+            --threshold 10
           fail-above: true
           fail-regression: false
           comment: false
