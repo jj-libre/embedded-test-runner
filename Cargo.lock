@@ -142,7 +142,7 @@ dependencies = [
 
 [[package]]
 name = "embedded-test-host-runner"
-version = "0.1.1"
+version = "0.1.2"
 dependencies = [
  "anyhow",
  "clap",
@@ -154,7 +154,7 @@ dependencies = [
 
 [[package]]
 name = "embedded-test-qemu-runner"
-version = "0.1.1"
+version = "0.1.2"
 dependencies = [
  "anyhow",
  "clap",
@@ -165,7 +165,7 @@ dependencies = [
 
 [[package]]
 name = "embedded-test-renode-runner"
-version = "0.1.1"
+version = "0.1.2"
 dependencies = [
  "anyhow",
  "clap",
@@ -177,7 +177,7 @@ dependencies = [
 
 [[package]]
 name = "embedded-test-runner-core"
-version = "0.1.1"
+version = "0.1.2"
 dependencies = [
  "anyhow",
  "clap",
