@@ -15,8 +15,8 @@ pub(crate) enum Venue {
 }
 
 impl Venue {
-    /// Directory under `templates/` holding what every example of the venue
-    /// shares.
+    /// Directory under `templates/examples/` holding what every example of the
+    /// venue shares.
     pub(crate) fn name(self) -> &'static str {
         match self {
             Venue::Host => "host",

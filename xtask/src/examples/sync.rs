@@ -1,8 +1,8 @@
 //! Keeps the files every example of a venue shares identical to the venue's
 //! template.
 //!
-//! Only files that carry nothing per-target live under `templates/`; anything
-//! per-target is written by hand.
+//! Only files that carry nothing per-target live under `templates/examples/`;
+//! anything per-target is written by hand.
 
 use std::fs;
 use std::path::{Path, PathBuf};
@@ -93,7 +93,7 @@ fn templates(root: &Path, venue: Venue) -> Result<Vec<TemplateFile>> {
 }
 
 fn template_dir(root: &Path, venue: Venue) -> PathBuf {
-    root.join("templates").join(venue.name())
+    root.join("templates/examples").join(venue.name())
 }
 
 fn reads_the_same(path: &Path, contents: &[u8]) -> Result<bool> {
@@ -164,7 +164,7 @@ mod tests {
         let root = Path::new("root");
         assert_eq!(
             template_dir(root, Venue::Renode),
-            Path::new("root").join("templates").join("renode")
+            Path::new("root/templates/examples/renode")
         );
     }
 }
