@@ -21,6 +21,14 @@ pub enum Outcome {
     RunnerError(anyhow::Error),
 }
 
+/// Help text on the exit codes that [`Outcome`] turns into.
+pub const EXIT_CODES: &str = "\
+Exit codes:
+
+- 0: all tests passed
+- 1: tests failed
+- 2: the runner failed";
+
 impl Termination for Outcome {
     fn report(self) -> ExitCode {
         match self {

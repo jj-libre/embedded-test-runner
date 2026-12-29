@@ -9,8 +9,8 @@ mod verdict;
 
 pub use cli::CommonArgs;
 pub use harness::{
-    DebugPortError, DebugSelectionError, ExecutionMode, Outcome, Venue, announce_debug_port,
-    announce_test_to_debug, debug_port, main, run, select_test_to_debug,
+    DebugPortError, DebugSelectionError, EXIT_CODES, ExecutionMode, Outcome, Venue,
+    announce_debug_port, announce_test_to_debug, debug_port, main, run, select_test_to_debug,
 };
 pub use protocol::{Invocation, TestMeta};
 pub use verdict::Observation;

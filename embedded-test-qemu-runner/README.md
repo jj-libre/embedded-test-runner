@@ -35,25 +35,11 @@ cargo test --target thumbv7m-none-eabi
 
 ### Flags
 
-| Flag | Meaning | Default |
-|---|---|---|
-| `--qemu <COMMAND>` | QEMU binary plus its board arguments, shell-quoted | required |
-| `--timeout <SECS>` | Per-test timeout, overridable with `#[timeout(N)]` | `10` |
-| `--verbose` | Print the discovered tests and each QEMU invocation | off |
-| `--debug` | Run one test and hold it for a debugger | off |
-| `--gdb <PORT>` | Port the GDB stub is served on, required by `--debug` | off |
+The [command-line reference](docs/cli.md) lists all flags and exit codes.
 
 `--qemu` describes the board. The runner appends `-kernel` and
 `-semihosting-config` itself, and `-gdb`/`-S` under `--gdb`, so a `--qemu`
 containing any of them is rejected.
-
-### Exit codes
-
-| Code | |
-|---|---|
-| `0` | all tests passed |
-| `1` | tests failed |
-| `2` | the runner failed |
 
 ### Debugging a test
 

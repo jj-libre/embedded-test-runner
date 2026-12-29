@@ -37,17 +37,7 @@ cargo test --target thumbv7m-none-eabi
 
 ### Flags
 
-| Flag | Meaning | Default |
-|---|---|---|
-| `--platform <FILE>` | Platform description for the board | required |
-| `--script <FILE>` | Extra `.resc`, run after the platform and before the ELF | none |
-| `--renode <PATH>` | Renode executable, or the `RENODE` environment variable | `renode` |
-| `--cpu <NAME>` | Name of the CPU in the platform description | `cpu` |
-| `--timeout <SECS>` | Per-test bound in **virtual** seconds, overridable with `#[timeout(N)]` | `10` |
-| `--wall-timeout <SECS>` | Wall-clock bound on Renode itself | `120` |
-| `--debug` | Run one test and hold it for a debugger | off |
-| `--gdb <PORT>` | Port the GDB stub is served on, required by `--debug` | off |
-| `--verbose` | Print the discovered tests and each monitor command | off |
+The [command-line reference](docs/cli.md) lists all flags and exit codes.
 
 `--timeout` is virtual time, enforced by Renode's `RunFor`, so it does not
 depend on host speed. `--wall-timeout` only catches Renode getting stuck; raise
@@ -56,14 +46,6 @@ it for suites with a large virtual budget.
 `--cpu` is needed because the runner addresses the semihosting handler by name
 (`cpu.semihosting …`) to pass the test address in and read the result back. Most
 platforms name the CPU `cpu`; SMP platforms usually use `cpu0`.
-
-### Exit codes
-
-| Code | |
-|---|---|
-| `0` | all tests passed |
-| `1` | tests failed |
-| `2` | the runner failed |
 
 ### Debugging a test
 

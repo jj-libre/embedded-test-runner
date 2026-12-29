@@ -42,19 +42,7 @@ array.
 
 ### Flags
 
-| Flag | Meaning | Default |
-|---|---|---|
-| `--timeout <SECS>` | Per-test timeout, overridable with `#[timeout(N)]` | `10` |
-| `--verbose` | Print the discovered tests and each invocation | off |
-| `--debug` | Name the one test a selection resolves to, and run nothing | off |
-
-### Exit codes
-
-| Code | |
-|---|---|
-| `0` | all tests passed |
-| `1` | tests failed |
-| `2` | the runner failed |
+The [command-line reference](docs/cli.md) lists all flags and exit codes.
 
 ### Debugging a test
 

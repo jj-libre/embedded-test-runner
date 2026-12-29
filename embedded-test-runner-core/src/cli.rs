@@ -8,14 +8,15 @@ use crate::ExecutionMode;
 #[derive(Args, Debug)]
 pub struct CommonArgs {
     /// Per-test timeout fallback in seconds; `#[timeout(N)]` overrides it.
-    #[arg(long, default_value_t = 10, value_parser = clap::value_parser!(u32).range(1..))]
+    #[arg(long, default_value_t = 10, value_name = "SECS", value_parser = clap::value_parser!(u32).range(1..))]
     pub timeout: u32,
 
     /// Print discovered tests and venue invocations before running.
     #[arg(long)]
     pub verbose: bool,
 
-    /// Hold one test for a debugger, dropping the timeout.
+    /// Select exactly one test for a debugger. An emulator holds it until the
+    /// debugger connects; the host runner only names it and runs nothing.
     #[arg(long, env = "EMBEDDED_TEST_DEBUG")]
     pub debug: bool,
 

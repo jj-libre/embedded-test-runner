@@ -33,6 +33,7 @@ embedded-test-runner-core = { path = "embedded-test-runner-core", version = "0.1
 test-util = { path = "test-util" }
 anyhow = "1"
 clap = { version = "4", features = ["derive", "env"] }
+clap-markdown = "0.1.5"
 libtest-mimic = "0.8"
 object = "0.40"
 serde = { version = "1", features = ["derive"] }
