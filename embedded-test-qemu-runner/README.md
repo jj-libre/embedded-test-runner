@@ -8,7 +8,7 @@
 A Cargo runner that executes [`embedded-test`](https://github.com/probe-rs/embedded-test)
 suites inside QEMU.
 
-## Install
+## Installation
 
 ```bash
 cargo install embedded-test-qemu-runner          # from crates.io
@@ -17,7 +17,7 @@ cargo install --path embedded-test-qemu-runner   # from a checkout of this repo
 
 QEMU: <https://www.qemu.org/download/>.
 
-## Use
+## Usage
 
 ```toml
 # .cargo/config.toml
@@ -41,7 +41,7 @@ The [command-line reference](docs/cli.md) lists all flags and exit codes.
 `-semihosting-config` itself, and `-gdb`/`-S` under `--gdb`, so a `--qemu`
 containing any of them is rejected.
 
-### Debugging a test
+### Debugging
 
 `--debug` starts QEMU with the guest halted and `--gdb <PORT>` says where the
 stub is served, so a debugger can attach and step through the test. They read
@@ -72,7 +72,7 @@ and refuses any other number. The per-test timeout does not apply. The
 - [rv32](examples/rv32/)
 - [rv64](examples/rv64/)
 
-## Use alongside hardware
+## Usage alongside hardware
 
 ```toml
 # .cargo/config.toml

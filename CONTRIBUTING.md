@@ -18,4 +18,5 @@ cargo clippy --all-targets              # lints, denied in CI
 cargo test --workspace                  # unit and integration tests
 UPDATE_DOCS=1 cargo test --workspace    # rewrite the command-line docs
 cargo xtask examples test               # every example, through its runner
+cargo xtask examples sync               # rewrite the files that examples share
 ```

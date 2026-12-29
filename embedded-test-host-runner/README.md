@@ -8,14 +8,14 @@
 A Cargo runner that executes [`embedded-test`](https://github.com/probe-rs/embedded-test)
 suites as native host processes.
 
-## Install
+## Installation
 
 ```bash
 cargo install embedded-test-host-runner          # from crates.io
 cargo install --path embedded-test-host-runner   # from a checkout of this repo
 ```
 
-## Use
+## Usage
 
 The suite must be built against embedded-test with the `std` feature, which
 swaps semihosting for ordinary process arguments and exit codes.
@@ -44,7 +44,7 @@ array.
 
 The [command-line reference](docs/cli.md) lists all flags and exit codes.
 
-### Debugging a test
+### Debugging
 
 The test binary is native, so a debugger launches it directly. The
 [std example](examples/std/) ships a CodeLLDB `launch.json` for it.
@@ -64,7 +64,7 @@ waiting for a debugger to run tests::arithmetic_holds
 
 - [std](examples/std/)
 
-## Use alongside hardware
+## Usage alongside hardware
 
 ```rust
 #![cfg_attr(target_os = "none", no_std)]

@@ -32,14 +32,6 @@ suites without a probe.
 | [`xtask`](xtask/) | Repository tasks |
 | [`test-util`](test-util/) | Testing utilities |
 
-## Development
-
-```bash
-cargo test                   # host tests
-cargo xtask examples test    # every example through its runner
-cargo xtask examples sync    # rewrite what the examples of a venue share
-```
-
 ## Licence
 
 MIT OR Apache-2.0.

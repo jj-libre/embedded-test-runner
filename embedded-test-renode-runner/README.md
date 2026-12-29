@@ -8,7 +8,7 @@
 A Cargo runner that executes [`embedded-test`](https://github.com/probe-rs/embedded-test)
 suites inside [Renode](https://renode.io).
 
-## Install
+## Installation
 
 ```bash
 cargo install embedded-test-renode-runner          # from crates.io
@@ -19,7 +19,7 @@ Renode must be **1.17.0** or later. Semihosting needs `CPU.SemihostingHandler`,
 which earlier releases lack; there the run fails with
 `Error E04: Could not resolve type: 'CPU.SemihostingHandler'`.
 
-## Use
+## Usage
 
 ```toml
 # .cargo/config.toml
@@ -47,7 +47,7 @@ it for suites with a large virtual budget.
 (`cpu.semihosting …`) to pass the test address in and read the result back. Most
 platforms name the CPU `cpu`; SMP platforms usually use `cpu0`.
 
-### Debugging a test
+### Debugging
 
 `--debug` holds the guest at its reset vector and `--gdb <PORT>` says where the
 stub is served, so a debugger can attach and step through the test. They read
@@ -95,7 +95,7 @@ semihosting: CPU.SemihostingHandler @ cpu
 - [cortex-m](examples/cortex-m/)
 - [aarch32](examples/aarch32/)
 
-## Use alongside hardware
+## Usage alongside hardware
 
 ```toml
 # .cargo/config.toml
