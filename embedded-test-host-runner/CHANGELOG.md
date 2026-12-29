@@ -7,6 +7,13 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [0.1.2](https://github.com/jj-libre/embedded-test-runner/compare/embedded-test-host-runner-v0.1.1...embedded-test-host-runner-v0.1.2) - 2026-12-29
+
+### Other
+
+- updates
+- generate command-line reference
+
 ## [0.1.1](https://github.com/jj-libre/embedded-test-runner/compare/embedded-test-host-runner-v0.1.0...embedded-test-host-runner-v0.1.1) - 2026-11-04
 
 ### Fixed
